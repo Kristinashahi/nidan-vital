@@ -47,7 +47,7 @@ const PatientTable = ({ patients, loading }) => {
               <td style={tableCellStyle}>
                 {patient.bloodPressure}
                 {patient.systolic >= 140 || patient.diastolic >= 90 ? (
-                  <span style={{ color: '#ef4444', marginLeft: '8px', fontSize: '12px' }}>⚠️ High</span>
+                  <span style={{ color: '#ef4444', marginLeft: '8px', fontSize: '12px' }}>High</span>
                 ) : null}
               </td>
               <td style={tableCellStyle}>
