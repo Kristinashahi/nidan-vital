@@ -93,7 +93,7 @@ const Dashboard = () => {
       {/* Header */}
       <header style={{ marginBottom: '32px' }}>
         <h1 style={{ fontSize: '32px', fontWeight: 'bold', color: '#1f2937', marginBottom: '8px' }}>
-          Clinical Workflow Dashboard
+          Nidan Vitals Dashboard
         </h1>
         <p style={{ color: '#6b7280', fontSize: '16px' }}>
           FHIR R4 Patient Vitals Management System
